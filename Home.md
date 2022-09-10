@@ -1,4 +1,5 @@
-`import json
+```
+import json
 import requests
 from array import *
 from math import sqrt
@@ -24,4 +25,5 @@ def data(c1,c2,n,h,v):
     print(la2)
     # df=pd.DataFrame({'usd':la1,'eur':la2})
     # df.to_excel('D:\\Python\\program\\curr.xlsx')
-data('usd','eur',1,10,100)`
+data('usd','eur',1,10,100)
+```
