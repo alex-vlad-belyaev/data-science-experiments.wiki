@@ -27,3 +27,4 @@ def data(c1,c2,n,h,v):
     # df.to_excel('D:\\Python\\program\\curr.xlsx')
 data('usd','eur',1,10,100)
 ```
+test 
